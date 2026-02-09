@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>E-vergi.az</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        .hero-section {
+            background: linear-gradient(135deg, #001529 0%, #003366 100%);
+            padding: 100px 0;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+
+
+        .badge-official {
+            background: rgba(0, 209, 255, 0.1);
+            color: #00d1ff;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            border: 1px solid rgba(0, 209, 255, 0.3);
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+
+        .hero-section h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+
+        .hero-description {
+            font-size: 18px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 600px;
+            margin-bottom: 40px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-main {
+            background-color: #00d1ff;
+            color: #001529;
+            padding: 15px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+
+        .btn-main:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: white;
+        }
+
+        #nn {
+            box-shadow: 3px 5px 9px black;
+
+        }
+
+        #search-input::placeholder {
+            color: darkblue
+        }
+
+        #search-input3 {
+            background-color: transparent;
+            color: darkblue;
+            border-radius: 10%;
+            border: darkblue 1px solid;
+        }
+
+        #search-input3 {
+            background-color: transparent;
+            color: #001529;
+            border: #001529 1px solid;
+            padding: 5px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        #search-input3:hover {
+            background-color: rgb(3, 3, 93);
+            color: white;
+        }
+
+        .nav-logo-img {
+            height: 65px;
+            width: auto;
+            display: inline-block;
+            vertical-align: middle;
+            border-radius: 25%;
+        }
+
+
+        .navbar-brand {
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+
+        .card {
+            transition: all 0.3s ease-in-out;
+            cursor: pointer;
+
+        }
+
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 21, 41, 0.2) !important;
+            border-top-color: #00d1ff !important;
+        }
+
+        #slm:hover {
+            background-color: #ffffff;
+            transform: translateY(-15px) !important;
+            box-shadow: black 4px 3px 2px !important;
+            transition: all 0.3s ease-in-out !important;
+
+
+        }
+
+        .about-img-container {
+            position: relative;
+            padding: 20px;
+        }
+
+        .about-img-container img {
+            transition: transform 0.5s ease;
+        }
+
+        .about-img-container:hover img {
+            transform: scale(1.02);
+        }
+
+
+        .experience-badge .num {
+            display: block;
+            font-size: 28px;
+            font-weight: 800;
+            color: #00d1ff;
+        }
+
+        .experience-badge .text {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-modern {
+    background-color: #001529; 
+    color: #ffffff;
+    padding: 80px 0 30px 0;
+    margin-top: 100px;
+    border-top: 4px solid #00d1ff;
+}
+
+.footer-brand {
+    font-size: 28px;
+    font-weight: 800;
+    text-decoration: none;
+    color: #ffffff;
+    letter-spacing: -1px;
+}
+
+.footer-brand span {
+    color: #00d1ff;
+}
+
+.footer-desc {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #00d1ff;
+}
+
+.footer-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-menu li {
+    margin-bottom: 12px;
+}
+
+.footer-menu a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: 0.3s ease;
+    font-size: 15px;
+}
+
+.footer-menu a:hover {
+    color: #00d1ff;
+    padding-left: 8px;
+}
+
+
+
+.footer-input-group {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.footer-input-group input {
+    background: transparent;
+    border: none;
+    color: white;
+    padding-left: 15px;
+}
+
+.btn-azure {
+    background-color: #00d1ff;
+    color: #001529;
+    font-weight: 700;
+    border-radius: 8px !important;
+}
+
+.footer-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 50px 0 30px 0;
+}
+
+.footer-copyright {
+    font-size: 14px;
+}
+
+.designer-tag b {
+    color: #00d1ff;
+}
+
+.social-circles a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.1); /* Şəffaf dairə */
+    color: white;
+    border-radius: 50%;
+    margin-right: 12px;
+    transition: all 0.4s ease;
+    text-decoration: none;
+    font-size: 20px; /* İkonun ölçüsü */
+}
+
+/* Hər loqonun öz rəngi (Hover olanda) */
+.social-circles a:hover {
+    transform: translateY(-5px) rotate(360deg); /* Həm yuxarı qalxacaq, həm fırlanacaq */
+    color: white;
+}
+
+.social-circles a:nth-child(1):hover { background: #1877F2; } /* Facebook mavisi */
+.social-circles a:nth-child(2):hover { background: #0077B5; } /* LinkedIn mavisi */
+.social-circles a:nth-child(3):hover { background: #E4405F; } /* Instagram rəngi */
+.social-circles a:nth-child(4):hover { background: #25D366; } /* WhatsApp yaşılı */
+    </style>
+</head>
+
+<body>
+
+    <nav id="nn" class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="1.png" alt="E-vergi Loqo" class="nav-logo-img">
+                Əsas Səhifə
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Haqqımızda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Xidmətlər</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Yeniliklər
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Kitabxana</a></li>
+                            <li><a class="dropdown-item" href="#"> Əlaqə</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#"> Təlimatlar</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input id="search-input" class="form-control me-2" type="search" placeholder="Search"
+                        aria-label="Search" />
+                    <button id="search-input3" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge-official">RƏSMİ PORTAL</span>
+                <h1>E-VERGİ.AZ</h1>
+                <p class="hero-description">
+                    Azərbaycanın rəqəmsal vergi və mühasibatlıq platforması.
+                    Bəyannamələrin tərtibi və maliyyə hesabatlılığı üçün peşəkar həllər.
+                </p>
+                <div class="hero-btns">
+                    <a href="#" class="btn-main">Xidmətlər</a>
+                    <a href="#" class="btn-outline">Vergi Hesabla</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 border-top border-4 border-primary">
+                    <div class="card-body text-center p-4">
+                        <h5 class="fw-bold">Onlayn Mühasibat</h5>
+                        <p class="text-muted small">Kiçik və orta bizneslər üçün tam avtomatlaşdırılmış mühasibat
+                            dəstəyi.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary">Ətraflı</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 border-top border-4 border-info">
+                    <div class="card-body text-center p-4">
+                        <h5 class="fw-bold">Vergi Planlaması</h5>
+                        <p class="text-muted small">Vergi yüklərinin qanun çərçivəsində optimallaşdırılması və risk
+                            analizi.</p>
+                        <a href="#" class="btn btn-sm btn-outline-info">Ətraflı</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 border-top border-4 border-success">
+                    <div class="card-body text-center p-4">
+                        <h5 class="fw-bold">E-Bəyannamə</h5>
+                        <p class="text-muted small">Bütün növ vergi bəyannamələrinin vaxtında və səhvsiz göndərilməsi.
+                        </p>
+                        <a href="#" class="btn btn-sm btn-outline-success">Ətraflı</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 text-center">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div id="slm" class="p-4 border rounded-3 hover-shadow transition-all bg-white">
+                    <div class="text-primary mb-3"><i class="bi bi-calculator-fill fs-1"></i></div>
+                    <h6 class="fw-bold">Vergi Kalkulyatoru</h6>
+                    <p class="small text-muted">Maaş və vergi hesablamaları</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div id="slm" class="p-4 border rounded-3 hover-shadow transition-all bg-white">
+                    <div class="text-primary mb-3"><i class="bi bi-calendar-event fs-1"></i></div>
+                    <h6 class="fw-bold">Vergi Təqvimi</h6>
+                    <p class="small text-muted">Bəyannamə tarixlərini izlə</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div id="slm" class="p-4 border rounded-3 hover-shadow transition-all bg-white">
+                    <div class="text-primary mb-3"><i class="bi bi-book-half fs-1"></i></div>
+                    <h6 class="fw-bold">Məcəllə 2026</h6>
+                    <p class="small text-muted">Ən son dəyişikliklər</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div id="slm" class="p-4 border rounded-3 hover-shadow transition-all bg-white">
+                    <div class="text-primary mb-3"><i class="bi bi-headset fs-1"></i></div>
+                    <h6 class="fw-bold">Onlayn Konsultasiya</h6>
+                    <p class="small text-muted">Ekspertdən soruşun</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-img-container">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=1000"
+                            alt="E-vergi Komandası" class="img-fluid rounded-4 shadow-lg">
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6 ps-lg-5">
+                    <span class="badge-official mb-3">BİZ KİMİK?</span>
+                    <h2 class="fw-bold mb-4" style="color: #001529;">Biznesinizi Vergi Risklərindən Qoruyan <span
+                            class="text-primary">Etimadlı Tərəfdaşınız.</span></h2>
+                    <p class="text-muted mb-4">
+                        <strong>E-vergi.az</strong> olaraq, 2016-cı ildən bəri Azərbaycan bazarında sahibkarlara və
+                        şirkətlərə kompleks mühasibat, audit və vergi məsləhətçiliyi xidmətləri təqdim edirik.
+                        Məqsədimiz rəqəmsal həllər vasitəsilə vergi uçotunu sadələşdirmək və şəffaflığı təmin etməkdir.
+                    </p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                <span class="fw-semibold">Lisenziyalı Audit</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                <span class="fw-semibold">Peşəkar Komanda</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                <span class="fw-semibold">Məxfilik Zəmanəti</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                <span class="fw-semibold">Onlayn Dəstək</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn-main">Daha çox məlumat</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container my-5 py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center mb-5">
+                <h2 class="fw-bold">Sualınız var? Biz Cavablandıraq</h2>
+                <p class="text-muted">Ən çox soruşulan sualların cavabları bir yerdə.</p>
+            </div>
+            <div class="col-lg-10">
+                <div class="accordion shadow-sm" id="taxAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#q1">
+                                2026-cı ildə gəlir vergisi güzəştləri necə tətbiq olunur?
+                            </button>
+                        </h2>
+                        <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#taxAccordion">
+                            <div class="accordion-body">
+                                Qeyri-dövlət və qeyri-neft sektorunda çalışan şəxslər üçün 8,000 AZN-dək olan gəlirlər
+                                0% dərəcəsi ilə vergiyə cəlb olunur.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact-section py-5 bg-white">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <span class="badge-official mb-3">BİZİMLƏ ƏLAQƏ</span>
+                    <h2 class="fw-bold mb-4" style="color: #001529;">Sualınız var? <br><span
+                            class="text-primary">Mütəxəssislərimiz</span> cavablandırsın.</h2>
+                    <p class="text-muted mb-5">Vergi, mühasibat və qanunvericiliklə bağlı hər hansı bir sualınız
+                        yaranarsa, bizimlə əlaqə saxlamaqdan çəkinməyin.</p>
+
+                    <div class="contact-info-list">
+                        <div class="d-flex align-items-center mb-4 p-3 rounded-3 hover-light transition-all">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-0">Ünvanımız</h6>
+                                <p class="mb-0 small text-muted">Baku White City, Office Building 4,8-ci mərtəbə</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-4 p-3 rounded-3 hover-light transition-all">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-0">Telefon</h6>
+                                <p class="mb-0 small text-muted">+994 (51) 448 35 88 / +994 (50) 400 00 00</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center p-3 rounded-3 hover-light transition-all">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-envelope-at-fill"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-0">E-poçt</h6>
+                                <p class="mb-0 small text-muted">info@e-vergi.az</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-lg p-4 p-md-5 rounded-4">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-navy">Ad və Soyad</label>
+                                    <input type="text" class="form-control bg-light border-0 py-3"
+                                        placeholder="Məs: Magsudova Gunesh">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-navy">E-poçt</label>
+                                    <input type="email" class="form-control bg-light border-0 py-3"
+                                        placeholder="Mgunesh@mail.com">
+                                </div>
+                                <div class="col-md-12">
+                                    <label class="form-label small fw-bold text-navy">Mövzu</label>
+                                    <select class="form-select bg-light border-0 py-3">
+                                        <option selected>Mühasibat xidməti</option>
+                                        <option value="1">Vergi məsləhəti</option>
+                                        <option value="2">Audit xidməti</option>
+                                        <option value="3">Digər</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-12">
+                                    <label class="form-label small fw-bold text-navy">Mesajınız</label>
+                                    <textarea class="form-control bg-light border-0 py-3" rows="4"
+                                        placeholder="Sualınızı bura yazın..."></textarea>
+                                </div>
+                                <div class="col-md-12 mt-4">
+                                    <button type="submit" class="btn-main w-100 border-0">MÜRACİƏTİ GÖNDƏR</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<footer class="footer-modern">
+    <div class="container">
+        <div class="row gy-5">
+            <div class="col-lg-4 col-md-6">
+                <a class="footer-brand" href="#">
+                    E-VERGİ<span>.AZ</span>
+                </a>
+                <p class="footer-desc mt-3">
+                    Azərbaycanın biznes mühiti üçün innovativ vergi və mühasibat həlləri. 2026-cı ilin ən son texnologiyaları ilə xidmətinizdəyik.
+                </p>
+                <div class="social-circles mt-4">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h5 class="footer-title">Şirkət</h5>
+                <ul class="footer-menu">
+                    <li><a href="#">Haqqımızda</a></li>
+                    <li><a href="#">Komandamız</a></li>
+                    <li><a href="#">Karyera</a></li>
+                    <li><a href="#">Əlaqə</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title">Xidmətlər</h5>
+                <ul class="footer-menu">
+                    <li><a href="#">Vergi Hesabatları</a></li>
+                    <li><a href="#">Audit və Konsaltinq</a></li>
+                    <li><a href="#">Onlayn Mühasibat</a></li>
+                    <li><a href="#">Kadr uçotu</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title">Bülleten</h5>
+                <p class="small text-white-50">Yeniliklərdən anında xəbərdar olun.</p>
+                <div class="input-group footer-input-group">
+                    <input type="email" class="form-control shadow-none" placeholder="E-poçtunuz">
+                    <button class="btn btn-azure"><i class="bi bi-send"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-copyright">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">© 2026 E-vergi.az — Bütün hüquqlar qorunur.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <span class="designer-tag text-white-50">Designed by <b class="text-white">Gunesh Magsudova</b></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
